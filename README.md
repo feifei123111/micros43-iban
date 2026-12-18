@@ -1,8 +1,8 @@
 # Bulk IBAN Checksum Validator
 
-[![contest](https://make.fun/badge/contest/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9.svg?repo=feifei123111/micros43-iban)](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9)
-[![live rank](https://make.fun/badge/rank/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9.svg?repo=feifei123111/micros43-iban)](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/leaderboard)
-[![live reward](https://make.fun/badge/reward/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9.svg?repo=feifei123111/micros43-iban)](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/leaderboard)
+[![contest](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9.svg)](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9)
+[![live rank](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/feifei123111/micros43-iban/rank.svg)](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/leaderboard)
+[![live reward](https://make.fun/badge/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/feifei123111/micros43-iban/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9/leaderboard)
 
 Entry for the make.fun contest
 [Fastest Bulk IBAN Checksum Validator in Node](https://make.fun/bounty/u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9)
